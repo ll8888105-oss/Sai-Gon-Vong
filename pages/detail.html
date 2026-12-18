@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiếng rao đêm hẻm nhỏ | Khám phá | Sài Gòn Vọng</title>
+  <meta name="description" content="Nghe bản thu Tiếng rao bánh mì nóng giữa đêm ở hẻm 284 Lê Văn Sỹ, Quận 3 và đọc câu chuyện phía sau thanh âm quen thuộc của Sài Gòn.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,800;1,500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,800&display=swap" rel="stylesheet">  
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo" aria-label="Sài Gòn Vọng - Trang chủ">
+        <span class="logo-name">SÀI GÒN VỌNG</span>
+        <span class="logo-tag">Bảo tàng Âm thanh đô thị</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Điều hướng chính">
+        <a href="../index.html">Trang chủ</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="detail.html" class="active">Khám phá</a>
+        <a href="events.html">Triển lãm &amp; Vé</a>
+        <a href="contact.html">Liên hệ</a>
+        <a href="contact.html" class="btn btn-cta">Đặt vé ngay</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol class="container">
+      <li><a href="../index.html">Trang chủ</a></li>
+      <li><a href="detail.html">Khám phá</a></li>
+      <li aria-current="page">Tiếng rao đêm hẻm nhỏ</li>
+    </ol>
+  </nav>
+
+  <main>
+    <!-- 3.1 ĐẦU BÀI VIẾT -->
+    <header class="post-head container">
+      <p class="eyebrow">Đêm khuya &middot; Di sản đời sống &middot; Bản thu #SG-014</p>
+      <h1>Tiếng rao đêm hẻm nhỏ: Bản nhạc không khuông của Sài Gòn sau 11 giờ đêm</h1>
+      <p class="lead">Khi dòng xe ngoài trục đường lớn lắng xuống, những con hẻm sâu ở Quận 3 lại bước vào một nhịp sống riêng - nơi tiếng rao từ chiếc xe đạp cũ trở thành chiếc đồng hồ thân thuộc của cả xóm nhỏ.</p>
+    </header>
+
+    <section class="container" aria-label="Thông tin bản thu">
+      <dl class="meta-bar">
+        <div><dt>Địa điểm thu âm</dt><dd>Hẻm 284 Lê Văn Sỹ, P.14, Q.3, TP.HCM</dd></div>
+        <div><dt>Thời điểm ghi nhận</dt><dd>23:40 - Tháng 11/2025</dd></div>
+        <div><dt>Chủ thể âm thanh</dt><dd>Tiếng rao bánh mì nóng</dd></div>
+        <div><dt>Thời lượng bản thu</dt><dd>02 phút 45 giây</dd></div>
+      </dl>
+    </section>
+
+    <!-- 3.2 AUDIO PLAYER -->
+    <section class="container" aria-labelledby="player-title">
+      <div class="player">
+        <div class="player-img ph"><img src="../images/hem.jpg" alt="Con hẻm 284 Lê Văn Sỹ về đêm dưới ánh đèn vàng"></div>
+        <div class="player-main">
+          <h2 id="player-title">Tiếng rao bánh mì đêm hẻm 284 Lê Văn Sỹ <span class="player-sub">(Field Recording - Stereo)</span></h2>
+          <p class="player-tip">Bật âm lượng ~60% và đeo tai nghe để nghe rõ độ vang tự nhiên giữa hai dãy tường gạch.</p>
+
+          <audio id="sg-audio" preload="metadata">
+            <source src="../audio/1219(1).MP3" type="audio/mpeg">
+            Trình duyệt của bạn không hỗ trợ phát âm thanh.
+          </audio>
+
+          <div class="progress-row">
+            <input type="range" id="progress" min="0" max="100" value="0" step="0.1" aria-label="Tiến độ bản thu">
+            <span class="time"><span id="time-now">00:00</span> / <span id="time-total">02:45</span></span>
+          </div>
+
+          <div class="controls">
+            <button class="ctrl" id="btn-prev" aria-label="Về mốc thời gian trước"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+            <button class="ctrl ctrl-play" id="btn-play" aria-pressed="false">
+              <span class="icon-play" aria-hidden="true">&#9656;</span>
+              <span id="play-label">Phát âm thanh</span>
+            </button>
+            <button class="ctrl" id="btn-next" aria-label="Sang mốc thời gian sau"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5l11 7-11 7z"/></svg></button>
+          </div>
+          <p id="player-msg" class="player-msg" role="status"></p>
+        </div>
+      </div>
+
+      <div class="cues">
+        <h3>Mốc thời gian (bấm để nghe)</h3>
+        <ul>
+          <li><button class="cue" data-time="0"><span class="cue-time">00:00 - 00:35</span>Nền không gian tĩnh lặng của con hẻm, tiếng quạt máy từ cửa sổ lầu hai và tiếng xe lướt xa ngoài mặt tiền.</button></li>
+          <li><button class="cue" data-time="36"><span class="cue-time">00:36 - 01:20</span>Tiếng líp xe đạp cọt kẹt tiến gần, cất lên câu rao kéo dài ngân vang: "Bánh mì nóng đây... Bánh mì đặc ruột đây!".</button></li>
+          <li><button class="cue" data-time="81"><span class="cue-time">01:21 - 02:45</span>Tiếng mở cửa sắt rít nhẹ, vài câu hỏi thăm ngắn gọn rồi tiếng rao nhỏ dần về phía cuối hẻm.</button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3.3 BÀI VIẾT -->
+    <article class="article">
+      <h2>Khi phố lớn ngủ yên, con hẻm bắt đầu lên tiếng</h2>
+      <p>Người ta vẫn gọi Sài Gòn là thành phố không ngủ, nhưng đúng hơn là thành phố biết đổi giọng khi đêm xuống. Nếu ban ngày thuộc về bản hợp xướng gấp gáp của còi xe, công trình và những cuộc gọi vội vã, thì sau 22 giờ, sân khấu âm thanh nhường lại trọn vẹn cho những con hẻm nhỏ chỉ rộng vừa hai chiếc xe máy lách qua nhau.</p>
+      <p>Chính cấu trúc đặc trưng của hẻm Sài Gòn - hai dãy nhà ống san sát, bức tường gạch xây cao và những khúc cua gấp - đã biến mỗi con hẻm thành một phòng hòa nhạc có độ vang tự nhiên. Chỉ cần một giọng rao mộc mạc cất lên từ đầu hẻm, âm thanh sẽ len qua từng khe cửa chớp, vọng lên tận ban công tầng ba mà chẳng cần đến loa phóng thanh.</p>
+
+      <h2>Giai điệu không khuông nhạc của những gánh hàng khuya</h2>
+      <p>Khác hẳn những đoạn ghi âm phát lặp đi lặp lại bằng loa nén trên xe tải ngày nay, tiếng rao trực tiếp của cô bán bánh mì nóng, hủ tiếu gõ hay bắp xào mang theo "chữ ký âm thanh" không ai giống ai. Cách lấy hơi, chỗ luyến giọng ở chữ "nóng" hay khoảng nghỉ giữa hai nhịp rao đều thay đổi linh hoạt theo độ vắng của con hẻm và thói quen của từng hộ dân.</p>
+
+      <blockquote class="pullquote">
+        <p>“Cô đạp xe vô hẻm này hai mươi tám năm rồi. Có nhỏ hồi xưa học cấp hai hay chạy ra mua bánh mì nóng khuya ăn, giờ nó đi làm xa lâu lâu về thăm nhà, nghe tiếng rao vẫn chạy ra cười kêu: ‘Cô Bảy vẫn giọng y chang hồi đó ha!’.”</p>
+        <footer>- Cô Bảy Hòa (61 tuổi), người bán bánh mì nóng đêm tuyến Lê Văn Sỹ - Trần Quang Diệu.</footer>
+      </blockquote>
+
+      <h2>Ghi lại một thanh âm trước khi nó chỉ còn trong lời kể</h2>
+      <p>Trong quá trình khảo sát thực địa giai đoạn 2024-2026, đội ngũ Sài Gòn Vọng nhận thấy số lượng người rao hàng bằng giọng thật trong hẻm nội đô đã giảm đi rõ rệt. Các ứng dụng giao đồ ăn xuyên đêm tiện lợi hơn, chung cư khép kín mọc lên nhiều hơn và thế hệ bán hàng rong cũ cũng dần lớn tuổi.</p>
+      <p>Chúng mình lưu giữ bản thu này không phải để lãng mạn hóa sự vất vả của những chuyến mưu sinh lúc nửa đêm, mà để ghi nhận một sự thật văn hóa đẹp đẽ: những con người bình dị ấy đã âm thầm viết nên bản sắc âm thanh không thể thay thế của đô thị Sài Gòn suốt nhiều thập kỷ.</p>
+
+      <!-- 3.4 VIDEO HẬU TRƯỜNG -->
+      <!--<figure class="video-fig">
+        <video controls preload="none" poster="../images/detail-video-poster.jpg">
+          <source src="../video/hau-truong-sg-014.mp4" type="video/mp4">
+          Trình duyệt của bạn không hỗ trợ phát video.
+        </video>
+        <figcaption>Video hậu trường buổi thu âm tại hẻm 284 Lê Văn Sỹ.</figcaption>
+      </figure>
+    </article> -->
+  
+    <!-- HỘP KÊU GỌI ĐÓNG GÓP -->
+    <section class="container" aria-labelledby="community-title">
+      <div class="community">
+        <div>
+          <h2 id="community-title">Con hẻm nhà bạn từng có tiếng rao nào nghe là nhớ?</h2>
+          <p>Nếu bạn còn giữ một bản ghi âm cũ hay chỉ đơn giản là một kỷ niệm khó quên về âm thanh khu phố mình, hãy gửi về cho kho lưu trữ mở của Sài Gòn Vọng nhé!</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Gửi ký ức của bạn ngay &rarr;</a>
+      </div>
+    </section>
+
+    <!-- 3 TÁC PHẨM LIÊN QUAN -->
+    <section class="related container" aria-labelledby="related-title">
+      <h2 id="related-title" class="section-title">Nghe tiếp những thanh âm khác của thành phố:</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-img ph"><img src="../images/nha-tho-chanh-toa-sai-gon-1957.jpg" alt="Nhà thờ Đức Bà giữa dòng xe giờ tan tầm, Quận 1"></div>
+          <div class="card-body">
+            <h3>Hồi chuông chiều Nhà thờ Đức Bà</h3>
+            <p class="meta">Di sản &middot; 00:15</p>
+            <div class="card-actions"><a href="detail.html" class="btn btn-small">Nghe bản thu &rarr;</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img ph"><img src="../images/caphevot.webp" alt="Quán cà phê vợt bình dân trên đường Phan Đình Phùng"></div>
+          <div class="card-body">
+            <h3>Bản giao hưởng từ quán cà phê vợt</h3>
+            <p class="meta">Nhịp sáng &middot; 06:27</p>
+            <div class="card-actions"><a href="detail.html" class="btn btn-small">Nghe bản thu &rarr;</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img ph"><img src="../images/pha.webp" alt="Chuyến phà Thủ Thiêm qua sông Sài Gòn thời trước"></div>
+          <div class="card-body">
+            <h3>Tiếng còi phà Thủ Thiêm năm cũ</h3>
+            <p class="meta">Tư liệu xưa &middot; 01:25</p>
+            <div class="card-actions"><a href="detail.html" class="btn btn-small">Nghe bản thu &rarr;</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-title">SÀI GÒN VỌNG</h2>
+        <p>Không gian lưu trữ, triển lãm âm thanh thuộc Trung tâm Văn hóa và Lưu trữ Nghệ thuật đô thị Sài Gòn Vọng. Chúng mình giữ những thanh âm đời sống dễ phai giữa nhịp chuyển xô bồ ngày nay của thành phố, để bạn luôn có nơi quay về lắng nghe.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Khám phá nhanh</h2>
+        <ul>
+          <li><a href="../index.html#bo-suu-tap">Bộ sưu tập âm thanh</a></li>
+          <li><a href="about.html">Câu chuyện và Đội ngũ vận hành</a></li>
+          <li><a href="detail.html">Tác phẩm tiêu điểm: Tiếng rao đêm</a></li>
+          <li><a href="events.html">Lịch triển lãm và Giá vé</a></li>
+          <li><a href="contact.html">Đặt vé và Gửi ký ức</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Ghé thăm Offline</h2>
+        <address>
+          Không gian di sản Sài Gòn Vọng<br>
+          Tầng 2, Số 12 Nguyễn Văn Bình (Khu vực Đường sách), P. Bến Nghé, Quận 1, TP.HCM<br>
+          Mở cửa: Thứ 3 - Chủ nhật | 09:00 - 20:00 (Nghỉ Thứ 2)<br>
+          Hotline: 028 3824 2026<br>
+          Email: <a href="mailto:chao@saigonvong.vn">chao@saigonvong.vn</a><br>
+          Mạng xã hội: Instagram @saigonvong.vn | Facebook / SaiGonVong.Archive
+        </address>
+      </div>
+    </div>
+    <p class="copyright container">&copy; 2026 Sài Gòn Vọng. Bảo lưu mọi quyền. Dự án Bảo tồn Âm thanh Đô thị TP. Hồ Chí Minh.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
